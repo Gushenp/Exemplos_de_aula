@@ -15,7 +15,15 @@ public class Exemplo_caixas_de_dialogo {
                 null, 
                 "Bem vindo ao sistema!");
         
-       JOptionPane.showConfirmDialog(null, "confirme para");
+       int resposta = JOptionPane.showConfirmDialog(null, "confirme para");
+       if (resposta == JOptionPane.YES_NO_OPTION){
+           JOptionPane.showMessageDialog(null, "Pessoa apertou sim!");
+       } else {
+           JOptionPane.showMessageDialog(null, "Apertou não/cancelar");
+       }
+       
+       JOptionPane.showInputDialog(null, "nom");
     }
 
+    
 }
